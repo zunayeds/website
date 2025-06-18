@@ -63,14 +63,15 @@ const Hero = () => {
   const two = <h2 className="big-heading">Zunayed Shahriar.</h2>;
   const three = (
     <h3 className="big-heading">
-      I work with databases, APIs, and user interfaces to create a seamless user experience.
+      I design and build seamless user experiences by connecting databases, APIs, and user
+      interfaces.
     </h3>
   );
   const four = (
     <>
       <p>
-        I’m a senior software engineer specializing in building great digital experiences.
-        Currently, I’m focused on building Electronics Manufacturing System for{' '}
+        I’m a senior software engineer passionate about creating impactful digital products. Right
+        now, I’m focused on developing the Electronics Manufacturing System at{' '}
         <a href="https://www.jabil.com/" target="_blank" rel="noreferrer">
           Jabil
         </a>

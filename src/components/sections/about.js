@@ -125,7 +125,20 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['.NET', 'Angular', 'EF Core', 'TypeScript', 'MS SQL Server', 'Node.js'];
+  const skills = [
+    '.NET',
+    'Angular',
+    'EF Core',
+    'TypeScript',
+    'MS SQL Server',
+    'Node.js',
+    'Redis',
+    'RabbitMQ',
+    'SignalR',
+    'Azure DevOps',
+    'xUnit',
+    'Karma & Jasmine',
+  ];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
