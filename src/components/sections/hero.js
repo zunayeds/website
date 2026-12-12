@@ -75,7 +75,14 @@ const Hero = () => {
         <a href="https://www.westerndigital.com/" target="_blank" rel="noreferrer">
           Western Digital
         </a>
-        , building the central middleware API for its Manufacturing Execution System.
+        , building the central middleware API for its Manufacturing Execution System. I’m also a{' '}
+        <a
+          href="https://www.toptal.com/developers/resume/zunayed-shahriar"
+          target="_blank"
+          rel="noreferrer">
+          Toptal
+        </a>
+        -vetted developer, part of their top 3% of talent.
       </p>
     </>
   );
