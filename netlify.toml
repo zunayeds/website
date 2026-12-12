@@ -5,3 +5,6 @@
   # from source with node-gyp. The node-gyp bundled with Node 14 / npm 6 fails on the
   # image's newer Python ("invalid mode: 'rU'"). Force sharp to use its prebuilt binaries.
   SHARP_IGNORE_GLOBAL_LIBVIPS = "1"
+  # Node 17+ ships OpenSSL 3, which disables the md4 hash that this project's webpack 5.36
+  # and babel-loader use. Re-enable it so `gatsby build` doesn't fail with ERR_OSSL_EVP_UNSUPPORTED.
+  NODE_OPTIONS = "--openssl-legacy-provider"
