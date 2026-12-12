@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import { srConfig, email } from '@config';
 import sr from '@utils/sr';
 import { usePrefersReducedMotion } from '@hooks';
+import ToptalBadge from '../toptal-badge';
 
 const StyledContactSection = styled.section`
   max-width: 600px;
@@ -39,6 +40,10 @@ const StyledContactSection = styled.section`
     ${({ theme }) => theme.mixins.bigButton};
     margin-top: 50px;
   }
+
+  .toptal-badge {
+    margin-top: 60px;
+  }
 `;
 
 const Contact = () => {
@@ -67,6 +72,10 @@ const Contact = () => {
       <a className="email-link" href={`mailto:${email}`}>
         Say Hello
       </a>
+
+      <div className="toptal-badge">
+        <ToptalBadge />
+      </div>
     </StyledContactSection>
   );
 };

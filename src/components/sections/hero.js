@@ -70,12 +70,12 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        I’m a senior software engineer passionate about creating impactful digital products. Right
-        now, I’m focused on developing the Electronics Manufacturing System at{' '}
-        <a href="https://www.jabil.com/" target="_blank" rel="noreferrer">
-          Jabil
+        I’m a senior software engineer with 10+ years of experience building software systems, APIs,
+        and manufacturing applications. Right now, I’m a Technical Lead at{' '}
+        <a href="https://www.westerndigital.com/" target="_blank" rel="noreferrer">
+          Western Digital
         </a>
-        .
+        , building the central middleware API for its Manufacturing Execution System.
       </p>
     </>
   );

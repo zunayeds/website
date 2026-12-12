@@ -126,18 +126,18 @@ const About = () => {
   }, []);
 
   const skills = [
-    '.NET',
+    'C# / .NET',
     'Angular',
-    'EF Core',
     'TypeScript',
+    'EF Core',
     'MS SQL Server',
-    'Node.js',
+    'Microservices',
     'Redis',
     'RabbitMQ',
     'SignalR',
     'Azure DevOps',
     'xUnit',
-    'Karma & Jasmine',
+    'RAG & MCP',
   ];
 
   return (
@@ -148,6 +148,32 @@ const About = () => {
         <StyledText>
           <div>
             <p>Hello! My name is Zunayed.</p>
+
+            <p>
+              I’m a senior software engineer with over 10 years of experience building software
+              systems, APIs, and manufacturing applications, and I lead development across .NET and
+              Angular.
+            </p>
+
+            <p>
+              Today I’m a Technical Lead at Western Digital, where I’ve integrated 50+ APIs into a
+              central middleware layer serving 70+ internal applications. Before that, I tuned
+              performance across manufacturing, clinical, and sales systems. Lately I’ve also been
+              building AI-based tools that have cut development time by 50% and documentation time
+              by 70%.
+            </p>
+
+            <p>
+              I’m a{' '}
+              <a
+                className="inline-link"
+                href="https://www.toptal.com/developers/resume/zunayed-shahriar"
+                target="_blank"
+                rel="noreferrer">
+                Toptal-vetted
+              </a>{' '}
+              developer, part of their top 3% of talent.
+            </p>
 
             <p>Here are a few technologies I’ve been working with recently:</p>
           </div>
@@ -161,7 +187,7 @@ const About = () => {
           <div className="wrapper">
             <StaticImage
               className="img"
-              src="../../images/me.jpg"
+              src="../../images/me.png"
               width={500}
               quality={95}
               formats={['AUTO', 'WEBP', 'AVIF']}

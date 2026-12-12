@@ -14,4 +14,4 @@ url: 'https://celimited.com/'
 - Increased the performance of a crucial system process by 80% by optimizing algorithms and rewriting SQL queries.
 - Collaborated in the development process of the Robi Distributor App for Android using Xamarin Forms.
 - Captured client business requirements and conducted user acceptance test sessions at the client's end.
-- Guided junior developers targeted .NET Framework and MS SQL Server mentorship.
+- Mentored junior developers on .NET Framework and MS SQL Server.

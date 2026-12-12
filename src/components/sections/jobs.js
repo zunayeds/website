@@ -176,6 +176,7 @@ const Jobs = () => {
             frontmatter {
               title
               company
+              payroll
               location
               range
               url
@@ -273,7 +274,7 @@ const Jobs = () => {
           {jobsData &&
             jobsData.map(({ node }, i) => {
               const { frontmatter, html } = node;
-              const { title, url, company, range } = frontmatter;
+              const { title, url, company, payroll, range } = frontmatter;
 
               return (
                 <CSSTransition key={i} in={activeTabId === i} timeout={250} classNames="fade">
@@ -291,6 +292,7 @@ const Jobs = () => {
                         <a href={url} className="inline-link">
                           {company}
                         </a>
+                        {payroll && <>&nbsp;(Payroll- {payroll})</>}
                       </span>
                     </h3>
 
