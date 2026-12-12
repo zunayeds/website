@@ -1,6 +1,10 @@
 # Build command, publish directory and other env vars are configured in the Netlify UI.
 
 [build.environment]
+  # Pin Node explicitly (overrides .nvmrc and the UI default). The UI-installed
+  # @netlify/plugin-lighthouse@4 requires Node >=14.15 <20, and @netlify/plugin-gatsby's
+  # deps require >=18, so 18 is the only version that satisfies both.
+  NODE_VERSION = "18.20.8"
   # Netlify's build image ships a global libvips, which makes `sharp` try to compile
   # from source with node-gyp. The node-gyp bundled with Node 14 / npm 6 fails on the
   # image's newer Python ("invalid mode: 'rU'"). Force sharp to use its prebuilt binaries.
